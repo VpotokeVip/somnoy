@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Меркурий | Поток Новичка — пассивный доход от 52 000 ₽</title>
+  <meta name="description" content="Поток Новичка: вход от 0 ₽, бонус +50%, доход до 52 000 ₽/мес. Выберите свою волну в сообществе Меркурий. Пассивный доход 24/6.">
+  <!-- Preconnect & Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #FCF9F2;
+      color: #1E2A2C;
+      line-height: 1.48;
+      scroll-behavior: smooth;
+    }
+
+    /* деловой, строгий стиль с золотыми акцентами */
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    /* типографика */
+    h1, h2, h3, .heading-decor {
+      font-family: 'Inter', 'Cormorant Garamond', serif;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    h1 {
+      font-size: 3.4rem;
+      background: linear-gradient(130deg, #1F4E4A 0%, #B47C2E 80%);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      margin-bottom: 0.5rem;
+      font-weight: 800;
+    }
+
+    h2 {
+      font-size: 2rem;
+      font-weight: 700;
+      margin: 1.8rem 0 1rem 0;
+      border-left: 5px solid #C89A3E;
+      padding-left: 22px;
+      color: #1E3D3A;
+    }
+
+    h3 {
+      font-size: 1.6rem;
+      font-weight: 700;
+      margin: 1.5rem 0 0.8rem;
+      color: #2D5A55;
+    }
+
+    .section-subhead {
+      font-size: 1.1rem;
+      color: #5A4A2E;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 0.5rem;
+    }
+
+    /* карточки и блоки */
+    .card {
+      background: #FFFFFF;
+      border-radius: 24px;
+      padding: 2rem 2rem;
+      margin: 2rem 0;
+      box-shadow: 0 12px 28px -12px rgba(0, 0, 0, 0.05), 0 1px 2px rgba(0, 0, 0, 0.02);
+      border: 1px solid #EDE3D2;
+      transition: box-shadow 0.2s;
+    }
+
+    .card:hover {
+      box-shadow: 0 24px 40px -18px rgba(0, 0, 0, 0.12);
+    }
+
+    .badge {
+      display: inline-block;
+      background: #EBDCB8;
+      color: #4F3A1F;
+      font-weight: 700;
+      font-size: 0.75rem;
+      padding: 0.2rem 1rem;
+      border-radius: 30px;
+      letter-spacing: 0.4px;
+      margin-bottom: 1rem;
+      text-transform: uppercase;
+    }
+
+    .price-highlight {
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: #C27E2A;
+      margin: 0.25rem 0 0.75rem;
+      line-height: 1.2;
+    }
+
+    .grid-2col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+      gap: 2rem;
+      margin: 2rem 0;
+    }
+
+    .strategy-card {
+      background: white;
+      border-radius: 28px;
+      padding: 1.8rem;
+      border: 1px solid #EADDBF;
+      transition: transform 0.2s, border-color 0.2s;
+      box-shadow: 0 8px 18px rgba(0,0,0,0.02);
+    }
+
+    .strategy-card:hover {
+      transform: translateY(-3px);
+      border-color: #D4AF6A;
+    }
+
+    .strategy-title {
+      font-size: 1.7rem;
+      font-weight: 800;
+      margin: 0.5rem 0;
+      letter-spacing: -0.3px;
+    }
+
+    .pros-cons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin: 1.2rem 0;
+    }
+    .pros, .cons {
+      flex: 1;
+      background: #FBF9F4;
+      padding: 1rem 1.2rem;
+      border-radius: 1rem;
+      font-size: 0.95rem;
+    }
+    .pros {
+      border-left: 3px solid #2F7D5C;
+    }
+    .cons {
+      border-left: 3px solid #BC6F4B;
+    }
+    .pros strong, .cons strong {
+      display: block;
+      font-weight: 800;
+      margin-bottom: 8px;
+      font-size: 1rem;
+    }
+
+    .commentary {
+      background: #F5EFE2;
+      padding: 1rem 1.4rem;
+      border-radius: 20px;
+      margin-top: 1rem;
+      font-style: normal;
+      font-weight: 500;
+      border-left: 4px solid #B8873A;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.6rem 0;
+      background: white;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 1px 2px rgba(0,0,0,0.03);
+    }
+    th {
+      background: #EBE1CF;
+      font-weight: 700;
+      padding: 1rem;
+      text-align: left;
+    }
+    td {
+      padding: 0.9rem 1rem;
+      border-bottom: 1px solid #EEE5D8;
+    }
+
+    .params-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin: 1.5rem 0;
+    }
+    .param-item {
+      background: #FEFAF2;
+      padding: 0.6rem 1.2rem;
+      border-radius: 40px;
+      font-weight: 500;
+      font-size: 0.9rem;
+      border: 1px solid #E9DDC8;
+    }
+
+    .faq-block {
+      margin: 0.8rem 0;
+      border-bottom: 1px solid #EFE6D8;
+      padding: 1rem 0;
+    }
+    .faq-question {
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: #2F5A54;
+      display: flex;
+      justify-content: space-between;
+      cursor: pointer;
+    }
+    .faq-answer {
+      margin-top: 0.6rem;
+      color: #3F3E3A;
+      line-height: 1.45;
+      padding-left: 0.5rem;
+      border-left: 2px solid #DCC994;
+    }
+
+    .btn-cta {
+      background: #C89A3E;
+      border: none;
+      color: #1F2C24;
+      font-weight: 800;
+      font-size: 1.2rem;
+      padding: 14px 36px;
+      border-radius: 50px;
+      cursor: pointer;
+      transition: 0.2s;
+      font-family: 'Inter', sans-serif;
+      letter-spacing: 0.3px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+      width: fit-content;
+    }
+    .btn-cta:hover {
+      background: #B47C2E;
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px -8px rgba(180,124,46,0.3);
+    }
+
+    .contact-reveal {
+      background: #F1EBDF;
+      margin-top: 1.5rem;
+      padding: 1rem 1.6rem;
+      border-radius: 48px;
+      display: inline-flex;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+      font-weight: 600;
+      font-size: 1.1rem;
+      border: 1px solid #D6C29A;
+    }
+    .email-link {
+      color: #2B5E54;
+      font-weight: 700;
+      font-size: 1.2rem;
+      text-decoration: none;
+      border-bottom: 1px dashed #B9873C;
+    }
+    .email-link:hover {
+      border-bottom: 1px solid;
+    }
+
+    footer {
+      background: #1F2F2B;
+      color: #DCD0BB;
+      text-align: center;
+      padding: 2rem 0;
+      margin-top: 3.5rem;
+      font-size: 0.85rem;
+    }
+
+    hr {
+      margin: 2rem 0;
+      border: 0;
+      height: 1px;
+      background: linear-gradient(90deg, #E3D5BF, transparent);
+    }
+
+    @media (max-width: 720px) {
+      .container { padding: 0 20px; }
+      h1 { font-size: 2.2rem; }
+      h2 { font-size: 1.7rem; }
+      .card { padding: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <!-- шапка: точное совпадение с первыми фото -->
+  <div style="text-align: center; margin: 2rem 0 0.5rem;">
+    <div style="font-family: monospace; letter-spacing: 1px; font-size: 0.9rem; color: #AA8B54;">vpotokesomnoy.ru</div>
+    <h1>V POTOKE SO MNOY</h1>
+    <div style="font-size: 1.5rem; font-weight: 700; color: #34645E;">ТВОЁ УТРО ВСЕГДА НАЧИНАЕТСЯ С ДОХОДА</div>
+    <div style="background: #E8DDCD; display: inline-block; padding: 0.3rem 1.8rem; border-radius: 60px; margin-top: 1rem; font-weight: 700; font-size: 1.2rem;">52 000 ₽ в месяц: НАЧНИ ПОЛУЧАТЬ УЖЕ ЗАВТРА</div>
+    <div style="margin-top: 0.75rem;"><a href="#" style="font-weight: 600; color: #C6872C;">[ваш пассивный доход]</a></div>
+  </div>
+
+  <!-- В ПОТОКЕ СО МНОЙ - ВЫБЕРИ СВОЮ ВОЛНУ -->
+  <div class="card">
+    <h2>В ПОТОКЕ СО МНОЙ — ВЫБЕРИ СВОЮ ВОЛНУ</h2>
+    <p>Знаете, в чем главная проблема умных людей? Они слишком долго думают. Анализируют, ищут подвох, ждут идеального момента.</p>
+    <p>Знаете, в чем преимущество богатых людей? Они умеют пользоваться моментом, пока умные всё ещё думают.</p>
+    <p>Я не олигарх. Не финансовый гений, просто один из участников сообщества «Меркурий», которому представилась очень интересная возможность. И сейчас я расскажу вам про новый поток, который только что пополнил линейку других успешных потоков, помогающих обычным людям выходить на стабильный доход.</p>
+  </div>
+
+  <!-- ДЛЯ ТЕХ, КТО УСТАЛ ЖДАТЬ У МОРЯ ПОГОДЫ + описание сообщества -->
+  <div class="card">
+    <h2>ДЛЯ ТЕХ, КТО УСТАЛ ЖДАТЬ У МОРЯ ПОГОДЫ</h2>
+    <p><strong>Что общего между сёрфингом и нашим потоком Новичка?</strong> И там, и там главное — вовремя поймать волну, решиться и удержаться на ней.<br>Я не буду учить вас стоять на доске. А просто покажу, какие волны возможностей сейчас открыты в «Меркурии». А вы уже выбирайте, какая волна вам по размеру, по силе, страху и по кайфу. И вообще — ваше ли это.</p>
+    <p>«Меркурий» — это международное сообщество, где люди 13 лет на 8 международных площадках добровольно объединяют средства, чтобы разгонять свои потоки. Механика отточена годами. Овладев ею здесь, вы сможете масштабировать свой доход, участвуя в каждой из них. Представьте: <strong>один поток даёт от 45 000 ₽ в месяц.</strong> Семь — это уже более 300 000 ₽. Пассивно. Без начальников и графиков.</p>
+    <p>В сообществе «Меркурий» появился инструмент, который позволяет сразу выполнять все действия и управлять доходом.</p>
+  </div>
+
+  <!-- ЧТО ТАКОЕ ПОТОК НОВИЧКА -->
+  <div class="card">
+    <h2>ЧТО ТАКОЕ ПОТОК НОВИЧКА?</h2>
+    <p>Итак. Просто и понятно расскажу обо всем по-порядку.<br>Это не просто «ещё один инструмент». Это входной билет в систему, где деньги работают на вас 24/6.<br>Это специальный механизм сообщества «Меркурий» для тех, кто хочет уверенно и быстро увидеть первые результаты, вернуть вложения и понять как работает пассивный доход.</p>
+    <p><strong>Главная фишка:</strong> в первые три месяца доходность выше, а начисления происходят быстрее, а каждое ваше пополнение получает +50% подарком от сообщества (бонусная индексация).</p>
+  </div>
+
+  <!-- 4 способа: три основные + 93k -->
+  <div class="grid-2col">
+    <!-- ЛЕНИВЫЙ СЁРФЕР -->
+    <div class="strategy-card">
+      <div class="badge">Вход 0 ₽</div>
+      <div class="strategy-title">ЛЕНИВЫЙ СЁРФЕР</div>
+      <div class="price-highlight">от 52 000 ₽ и выше</div>
+      <p><strong>Вход: 0 ₽</strong> — результат от 52 000 ₽ и выше без вложений. Просто рассказываете о потоке знакомым. Каждый, кто зайдёт по вашей рекомендации и откроет поток, приносит вам 20% и от суммы входа и от реинвестиций.</p>
+      <p><strong>Пример:</strong> пригласили пятерых, каждый внёс по 200 000 ₽. Ваш бонус: 5 × 40 000 ₽ = 200 000 ₽ сразу же.</p>
+      <p><strong>Что дальше?</strong> Можете вложить эти деньги в свой поток и получить сразу 300 000 ₽ или вывести. Риска — ноль.</p>
+      <div class="pros-cons">
+        <div class="pros"><strong>Плюсы:</strong> Никаких рисков, вы ничего не вкладываете. Можно начать прямо сейчас, даже без своих денег. Пассивный доход начинает формироваться с первого приглашённого.</div>
+        <div class="cons"><strong>Минусы:</strong> Нужно общаться с людьми и объяснять. Результат зависит от вашей активности.</div>
+      </div>
+      <div class="commentary"><strong>Мой комментарий:</strong> Идеально для тех, у кого много знакомых, но нет свободных денег. Или для тех, кто хочет протестировать систему не рискуя ни рублём. Это способ собрать стартовый капитал и сразу войти в поток. Участники, которые начинали с этой волны, уже имеют собственный работающий поток и стабильный доход.</div>
+    </div>
+
+    <!-- МАКСИМУМ СРАЗУ -->
+    <div class="strategy-card">
+      <div class="badge">МАКСИМУМ СРАЗУ</div>
+      <div class="strategy-title">МАКСИМУМ СРАЗУ</div>
+      <div class="price-highlight">200 000 ₽</div>
+      <p><strong>Результат:</strong> 52 000 ₽ в месяц с первого дня. Вносите 200 000 ₽ → система добавляет 100 000 ₽ → в потоке <strong>300 000 ₽</strong>. Каждый будний день начисляется 6 000 ₽. Из них: 4 000 ₽ возвращается в поток (чтобы он снова стал 300 000 ₽), 2 000 ₽ забирается себе чистыми. В месяц (26 дней): 52 000 ₽ чистыми. После 3 месяцев индексация станет платной (≈6 600 ₽/мес), но вы всё равно будете забирать более 45 000 ₽/мес.</p>
+      <div class="pros-cons">
+        <div class="pros"><strong>Плюсы:</strong> Никого приглашать не нужно. Начисления для вывода на себя идут с первого дня. Максимальный доход сразу.</div>
+        <div class="cons"><strong>Минусы:</strong> Нужна крупная сумма на старте. Нужно часть прибыли реинвестировать для поддержания максимума.</div>
+      </div>
+      <div class="commentary"><strong>Мой комментарий:</strong> Этот вариант выбирают те, у кого есть свободные 200 000 ₽ и кто хочет получать пассивный доход уже сегодня. Самый быстрый способ выйти на стабильный доход без ожидания.</div>
+    </div>
+
+    <!-- ЗОЛОТАЯ СЕРЕДИНА 100k -->
+    <div class="strategy-card">
+      <div class="badge">ЗОЛОТАЯ СЕРЕДИНА</div>
+      <div class="strategy-title">ЗОЛОТАЯ СЕРЕДИНА</div>
+      <div class="price-highlight">100 000 ₽</div>
+      <p><strong>Результат:</strong> через 3 месяца — те же 52 000 ₽ в месяц, но с меньшим стартом. Вносите 100 000 ₽ → +50 000 ₽ от системы → 150 000 ₽ в потоке. Каждый будний день начисляется 3 000 ₽. Вы ничего не выводите, а снова вносите эти 3 000 ₽ обратно (и снова получаете +50% индексации). За счёт этого поток растёт примерно на 1% в день. <br><strong>Через 1 месяц — 194 250 ₽</strong><br><strong>Через 2 месяца — 251 550 ₽</strong><br>Примерно через 70 рабочих дней — 300 000 ₽. Как только поток достигает 300 000 ₽ — забираете по 2 000 ₽ каждый день.</p>
+      <div class="pros-cons">
+        <div class="pros"><strong>Плюсы:</strong> Никого приглашать не нужно. Вход вдвое меньше. Вы сами разгоняете свой поток. К концу 3 месяца выходите на максимальную доходность.</div>
+        <div class="cons"><strong>Минусы:</strong> Три месяца без вывода денег. Нужно строго соблюдать график реинвестирования.</div>
+      </div>
+      <div class="commentary"><strong>Мой комментарий:</strong> Это мой любимый способ. Он даёт ощущение, что ты сам строишь свой «локомотив». И через три месяца получаешь такой же результат, как при входе с 200 000 ₽, но с меньшими начальными вложениями.</div>
+    </div>
+  </div>
+
+  <!-- Точный расчёт: 93 000 ₽ (из фото 13) -->
+  <div class="card">
+    <div class="badge">ТОЧНЫЙ РАСЧЁТ</div>
+    <h3>Вход: 93 000 ₽ — ровно через 90 дней поток 300 000 ₽</h3>
+    <p><strong>Результат:</strong> ровно через 90 дней — поток 300 000 ₽, без переплат. Хотите ровно через 90 дней бесплатной индексации иметь поток 300 000 ₽? Всё просчитано. При ежедневном реинвесте поток растёт на 1% в рабочий день. За 90 календарных дней рабочих примерно 77. Вносите 93 000 ₽. Получаете 46 500 ₽ подарком = 139 500 ₽ в потоке. 77 рабочих дней реинвестируете всё подряд → выходите на 300 000 ₽ ровно к последнему дню бесплатного периода.</p>
+    <div class="pros-cons">
+      <div class="pros"><strong>Плюсы:</strong> Никого приглашать не нужно. Минимальная сумма для гарантированного выхода на максимум. Всё просчитано до копейки.</div>
+      <div class="cons"><strong>Минусы:</strong> Три месяца без вывода денег. Нужно строго соблюдать график реинвестирования.</div>
+    </div>
+    <div class="commentary"><strong>Мой комментарий:</strong> Идеальный маршрут для тех, кто хочет ровно через три месяца выйти на пассивный доход 52 000 ₽/мес без лишних сюрпризов.</div>
+  </div>
+
+  <!-- ЕСЛИ СТАРТ СКРОМНЕЕ - ТАБЛИЦА -->
+  <div class="card">
+    <h2>ЕСЛИ СТАРТ СКРОМНЕЕ — ПОТОК ТОЖЕ РАБОТАЕТ</h2>
+    <p>Не у всех есть 93 000 или 100 000 ₽ под рукой. И это нормально. Поток Новичка создан так, чтобы каждый мог стартовать с комфортной суммы, а система сама помогала разогнать капитал. В таблице ниже — точные расчёты для ежедневного полного реинвестирования (без вывода). Цифры показывают, через сколько рабочих дней ваш поток достигнет максимума 300 000 ₽.</p>
+    <table>
+      <thead><tr><th>Сумма входа</th><th>С индексацией (+50%)</th><th>Рабочих дней до 300 000 ₽</th></tr></thead>
+      <tbody>
+        <tr><td>60 000 ₽</td><td>90 000 ₽</td><td>121 рабочих дней</td></tr>
+        <tr><td>70 000 ₽</td><td>105 000 ₽</td><td>106 рабочих дней</td></tr>
+        <tr><td>80 000 ₽</td><td>120 000 ₽</td><td>93 рабочих дня</td></tr>
+        <tr><td>90 000 ₽</td><td>135 000 ₽</td><td>81 рабочий день</td></tr>
+      </tbody>
+    </table>
+    <p><em>Как считали: ежедневный реинвест + бонусная индексация 50% на каждое пополнение. Первые 77 рабочих дней индексация полностью в подарок — ваш главный ресурс. Даже с 60 000 ₽ через 121 рабочий день вы выходите на поток 300 000 ₽ и начинаете забирать 2 000 ₽ в день.</em></p>
+  </div>
+
+  <!-- КЛЮЧЕВЫЕ ПАРАМЕТРЫ ПОТОКА НОВИЧКА (фото 17) -->
+  <div class="card">
+    <h2>КЛЮЧЕВЫЕ ПАРАМЕТРЫ ПОТОКА НОВИЧКА</h2>
+    <div class="params-list">
+      <span class="param-item">Открытие / реинвестирование: от 2 000 ₽</span>
+      <span class="param-item">Максимум потока: 300 000 ₽</span>
+      <span class="param-item">Дней начислений в месяц: 26-27</span>
+      <span class="param-item">Индексация: +50% (бесплатно 90 дней)</span>
+      <span class="param-item">Ежедневные начисления: 2%</span>
+      <span class="param-item">Рост при реинвесте: 1% в день</span>
+      <span class="param-item">Реферальный бонус: 20% от взносов и реинвестиций</span>
+    </div>
+    <p><strong>Если не реинвестировать, а вывести сумму:</strong> Например, внесли 200 000 ₽, получили индексацию 50% и на следующий день решили выводить. Для полного вывода 200 000 ₽ потребуется всего 55 рабочих дней (немного больше 2-х месяцев). Вы управляете процессом.</p>
+    <hr>
+    <h3>ЧТО БУДЕТ ЧЕРЕЗ 3 МЕСЯЦА</h3>
+    <p><strong>Сколько буду получать?</strong> — от 45 000 ₽ в месяц даже с платной индексацией. <strong>Что будет с потоком?</strong> — Он продолжает работать, вы сами регулируете: реинвест или вывод.</p>
+    <div style="background: #F6F0E6; padding: 1rem; border-radius: 20px; margin-top: 1rem;">
+      <strong>ВАЖНО ЗНАТЬ:</strong> Это не прогноз, а расчёт. Механика фиксирована: +50% индексация, 2% начисления, верхнее ограничение 300 000 ₽. После 90 дней доходность остаётся высокой. Даже с учётом платной индексации вы получаете больше 45 000 ₽ в месяц — выше, чем даёт большинство банковских депозитов за год.
+    </div>
+  </div>
+
+  <!-- Адаптивный лендинг (изображение photo_4 и прочее) -->
+  <div class="card">
+    <h2>Адаптивный лендинг по потоку Новичка</h2>
+    <p>Подходит для людей, не погруженных в философию Меркурия, различия потоков, специфические термины. Заточен на привлечение первой линии в максимально понятной форме и гибкостью к бюджету.</p>
+    <p><strong>Стандартная цена лендинга: 25 000 ₽</strong></p>
+    <p><strong>Варианты стоимости для меркурианцев:</strong><br>
+    - Предоплата 100%: 10 000 ВВ / 14 000 ₽<br>
+    - После сдачи лендинга: 14 000 ВВ / 18 000 ₽</p>
+    <p><em>Окупаемость с первого открытого потока. Работает 24/7. Заказчик получает уникальный лендинг под себя: цветовая гамма заказчика, индивидуальный дизайн.</em></p>
+  </div>
+
+  <!-- ЧЕСТНЫЕ ОТВЕТЫ НА ЧАСТЫЕ ВОПРОСЫ (все детали из фото) -->
+  <div class="card">
+    <h2>ЧЕСТНЫЕ ОТВЕТЫ НА ЧАСТЫЕ ВОПРОСЫ</h2>
+    
+    <div class="faq-block"><div class="faq-question">— А если я реинвестирую не всё, а часть?</div><div class="faq-answer">Пожалуйста. Это ваш выбор. Тогда рост будет медленнее, зато вы начнёте получать живые деньги раньше. Даже частичное реинвестирование даёт рост. Если будете забирать часть сразу, выход на 300 000 ₽ займёт больше времени, но вы начнёте получать деньги уже сейчас.</div></div>
+    <div class="faq-block"><div class="faq-question">— А если я ничего не понимаю в процентах?</div><div class="faq-answer">Напишите мне. Я всё объясню подробно. Даже если вы ни разу не открывали банковское приложение. В потоке есть понятная таблица и поддержка кураторов.</div></div>
+    <div class="faq-block"><div class="faq-question">— Если я не могу вложить 100 тысяч? У меня только 50 000 ₽.</div><div class="faq-answer">50 000 ₽ — тоже работающий инструмент. Вносите 50 000 ₽ → система добавляет 25 000 ₽ → в потоке 75 000 ₽. Ежедневное начисление 2% = 1 500 ₽. За 3 месяца реинвестирования из 75 000 ₽ можно вырастить поток до 161 000 ₽. А если добавите ещё позже — дойдёте и до максимума. Главное — начать.</div></div>
+    <div class="faq-block"><div class="faq-question">— Если я забуду нажать начисление?</div><div class="faq-answer">В воскресенье система отдыхает — начислений нет. Если пропустите день реинвестирования в будни, ничего страшного. Вы сможете реинвестировать на следующий день, но без индексации за пропущенный день. Поток просто не вырастет на 1% в этот день, но и не уменьшится.</div></div>
+    <div class="faq-block"><div class="faq-question">— Если я приглашу друга или знакомую, сколько получу?</div><div class="faq-answer">20% от взносов и реинвестиций приглашённого вами в поток Новичка. С 200 000 ₽ → 40 000 ₽ сразу. Реферальные начисляются не только с первого взноса, но и с каждого последующего реинвестирования вашего партнёра. Это не разовый бонус, а постоянный поток.</div></div>
+    <div class="faq-block"><div class="faq-question">— А вдруг всё рухнет завтра?</div><div class="faq-answer">Сообщество «Меркурий» существует более 13 лет на 8 международных площадках. Механика прозрачна и отточена годами. Это не гарантия, но ориентир, подтверждённый сотнями тысяч участников.</div></div>
+    <div class="faq-block"><div class="faq-question">— Можно комбинировать вложения?</div><div class="faq-answer">Конечно. Например, внести 100 000 ₽ и при этом приглашать друзей — реферальные будут начисляться отдельно. Или дополнительно вносить в любое время комфортной суммой. Всё суммируется и индексируется.</div></div>
+    <div class="faq-block"><div class="faq-question">— А риск есть?</div><div class="faq-answer">Риск есть всегда, когда речь идёт о деньгах. Но здесь вы рискуете только тем, что внесли. Система существует более 13 лет, и механика прозрачна.</div></div>
+    <div class="faq-block"><div class="faq-question">— Что, если я передумаю и захочу выйти?</div><div class="faq-answer">Вы можете начать выводить полностью ежедневные начисления потока в любой момент. Никаких штрафов, комиссий, блокировок. Вход и выход свободный.</div></div>
+    <div class="faq-block"><div class="faq-question">— Сколько времени занимает регистрация и открытие потока?</div><div class="faq-answer">Всё вместе — 10–15 минут, если под рукой есть телефон. Я помогу на каждом шаге: от регистрации до первого пополнения. Самое сложное — решиться.</div></div>
+  </div>
+
+  <!-- ФИНАЛЬНЫЙ ВЫЗОВ + КНОПКА РАСКРЫТИЯ КОНТАКТА -->
+  <div class="card" style="text-align: center; background: linear-gradient(125deg, #FFFBF2, #FEF7EA);">
+    <div class="section-subhead">ВСЕ ПОНЯТНО. ЧТО ДАЛЬШЕ?</div>
+    <p style="font-size: 1.15rem; margin-bottom: 0.5rem;">1. Вы выбираете волну (или я помогаю подобрать под вашу сумму и цели).<br>2. Я помогаю зарегистрироваться (10–15 минут, я на связи).<br>3. Открываете поток Новичка (вносите сумму, получаете +50% бонусом).<br>4. Получаете первое начисление сразу.</p>
+    <p style="margin: 1rem 0; font-weight: 600;">Я проведу вас от регистрации до первого вывода. Никакой воды. Только конкретные шаги и поддержка.</p>
+    <p><strong>МОЙ ВАМ ВЫЗОВ. СЕГОДНЯ 7 АПРЕЛЯ 2026 ГОДА. ДЕНЬ, КОГДА У ВАС ПОЯВИЛСЯ ВЫБОР.</strong></p>
+    <p>Вы можете прочитать этот текст и закрыть страницу, а можете нажать кнопку, связаться со мной и войти в поток. Потратить 15 минут на регистрацию. Через месяц удивиться, как просто начали приходить деньги. Выбор, как всегда, за вами.</p>
+    
+    <!-- Кнопка, показывающая контактную почту -->
+    <div style="display: flex; justify-content: center; margin: 2rem 0 1rem;">
+      <button id="revealContactBtn" class="btn-cta">ХОЧУ В ПОТОК — СВЯЗАТЬСЯ</button>
+    </div>
+    <div id="contactEmailContainer" style="display: none; justify-content: center; margin-top: 1rem;">
+      <div class="contact-reveal">
+        <span>Контакт для связи и входа в поток:</span>
+        <a href="mailto:Assa555@bk.ru" class="email-link">Assa555@bk.ru</a>
+        <span style="font-size: 0.85rem;">(напишите, я помогу с регистрацией)</span>
+      </div>
+    </div>
+    <p style="font-size: 0.75rem; color: #7E6F58; margin-top: 1.5rem;">*Механика сообщества «Меркурий». Не является публичной офертой. Инструмент пассивного дохода.</p>
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <p>© V POTOKE SO MNOY — твой пассивный доход | Сообщество «Меркурий» | Поток Новичка: механика 13 лет на рынке</p>
+  </div>
+</footer>
+
+<script>
+  // Плавное отображение контакта при клике на кнопку
+  const btn = document.getElementById('revealContactBtn');
+  const contactDiv = document.getElementById('contactEmailContainer');
+  if (btn && contactDiv) {
+    btn.addEventListener('click', function(e) {
+      e.preventDefault();
+      if (contactDiv.style.display === 'none' || contactDiv.style.display === '') {
+        contactDiv.style.display = 'flex';
+        // Плавный скролл к контакту для удобства
+        contactDiv.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      } else {
+        contactDiv.style.display = 'none';
+      }
+    });
+  }
+  // Аккордеон для FAQ (доп. эстетика: скрывать/показывать ответы по желанию, но по умолчанию открыты)
+  // Для чистоты оставляем все ответы видимыми (как на изображениях)
+  // Никаких лишних эмодзи
+</script>
+</body>
+</html>
