@@ -450,29 +450,46 @@
     <div class="faq-block"><div class="faq-question">— Что, если я передумаю и захочу выйти?</div><div class="faq-answer">Вы можете начать выводить полностью ежедневные начисления потока в любой момент. Никаких штрафов, комиссий, блокировок. Вход и выход свободный.</div></div>
     <div class="faq-block"><div class="faq-question">— Сколько времени занимает регистрация и открытие потока?</div><div class="faq-answer">Всё вместе — 10–15 минут, если под рукой есть телефон. Я помогу на каждом шаге: от регистрации до первого пополнения. Самое сложное — решиться.</div></div>
   </div>
-
-  <!-- ФИНАЛЬНЫЙ ВЫЗОВ + КНОПКА РАСКРЫТИЯ КОНТАКТА -->
-  <div class="card" style="text-align: center; background: linear-gradient(125deg, #FFFBF2, #FEF7EA);">
-    <div class="section-subhead">ВСЕ ПОНЯТНО. ЧТО ДАЛЬШЕ?</div>
-    <p style="font-size: 1.15rem; margin-bottom: 0.5rem;">1. Вы выбираете волну (или я помогаю подобрать под вашу сумму и цели).<br>2. Я помогаю зарегистрироваться (10–15 минут, я на связи).<br>3. Открываете поток Новичка (вносите сумму, получаете +50% бонусом).<br>4. Получаете первое начисление сразу.</p>
-    <p style="margin: 1rem 0; font-weight: 600;">Я проведу вас от регистрации до первого вывода. Никакой воды. Только конкретные шаги и поддержка.</p>
-    <p><strong>МОЙ ВАМ ВЫЗОВ. СЕГОДНЯ 7 АПРЕЛЯ 2026 ГОДА. ДЕНЬ, КОГДА У ВАС ПОЯВИЛСЯ ВЫБОР.</strong></p>
-    <p>Вы можете прочитать этот текст и закрыть страницу, а можете нажать кнопку, связаться со мной и войти в поток. Потратить 15 минут на регистрацию. Через месяц удивиться, как просто начали приходить деньги. Выбор, как всегда, за вами.</p>
-    
-    <!-- Кнопка, показывающая контактную почту -->
-    <div style="display: flex; justify-content: center; margin: 2rem 0 1rem;">
-      <button id="revealContactBtn" class="btn-cta">ХОЧУ В ПОТОК — СВЯЗАТЬСЯ</button>
+<!-- ФИНАЛЬНЫЙ ВЫЗОВ + КНОПКА РАСКРЫТИЯ КОНТАКТА -->
+<div class="card" style="text-align: center; background: linear-gradient(125deg, #FFFBF2, #FEF7EA);">
+  <div class="section-subhead">ВСЕ ПОНЯТНО. ЧТО ДАЛЬШЕ?</div>
+  <p style="font-size: 1.15rem; margin-bottom: 0.5rem;">1. Вы выбираете волну (или я помогаю подобрать под вашу сумму и цели).<br>2. Я помогаю зарегистрироваться (10–15 минут, я на связи).<br>3. Открываете поток Новичка (вносите сумму, получаете +50% бонусом).<br>4. Получаете первое начисление сразу.</p>
+  <p style="margin: 1rem 0; font-weight: 600;">Я проведу вас от регистрации до первого вывода. Никакой воды. Только конкретные шаги и поддержка.</p>
+  
+  <!-- ТУТ ТЕПЕРЬ ДИНАМИЧЕСКАЯ ДАТА -->
+  <p><strong>МОЙ ВАМ ВЫЗОВ. <span id="currentDateSpan"></span> ДЕНЬ, КОГДА У ВАС ПОЯВИЛСЯ ВЫБОР.</strong></p>
+  
+  <p>Вы можете прочитать этот текст и закрыть страницу, а можете нажать кнопку, связаться со мной и войти в поток. Потратить 15 минут на регистрацию. Через месяц удивиться, как просто начали приходить деньги. Выбор, как всегда, за вами.</p>
+  
+  <!-- Кнопка, показывающая контактную почту -->
+  <div style="display: flex; justify-content: center; margin: 2rem 0 1rem;">
+    <button id="revealContactBtn" class="btn-cta">ХОЧУ В ПОТОК — СВЯЗАТЬСЯ</button>
+  </div>
+  <div id="contactEmailContainer" style="display: none; justify-content: center; margin-top: 1rem;">
+    <div class="contact-reveal">
+      <span>Контакт для связи и входа в поток:</span>
+      <a href="mailto:Assa555@bk.ru" class="email-link">Assa555@bk.ru</a>
+      <span style="font-size: 0.85rem;">(напишите, я помогу с регистрацией)</span>
     </div>
-    <div id="contactEmailContainer" style="display: none; justify-content: center; margin-top: 1rem;">
-      <div class="contact-reveal">
-        <span>Контакт для связи и входа в поток:</span>
-        <a href="mailto:Assa555@bk.ru" class="email-link">Assa555@bk.ru</a>
-        <span style="font-size: 0.85rem;">(напишите, я помогу с регистрацией)</span>
-      </div>
-    </div>
-    <p style="font-size: 0.75rem; color: #7E6F58; margin-top: 1.5rem;">*Механика сообщества «Меркурий». Не является публичной офертой. Инструмент пассивного дохода.</p>
   </div>
 </div>
+
+<script>
+  // Функция, которая показывает сегодняшнюю дату в реальном времени
+  function updateCurrentDate() {
+    const now = new Date();
+    const options = { year: 'numeric', month: 'long', day: 'numeric' };
+    // Пример вывода: "СЕГОДНЯ 17 АПРЕЛЯ 2026 ГОДА."
+    const formattedDate = now.toLocaleDateString('ru-RU', options).replace(' г.', '');
+    document.getElementById('currentDateSpan').innerHTML = `СЕГОДНЯ ${formattedDate.toUpperCase()} ГОДА.`;
+  }
+
+  // Вызываем сразу при загрузке
+  updateCurrentDate();
+
+  // И опционально обновляем каждую минуту (на случай, если страница будет открыта долго)
+  setInterval(updateCurrentDate, 60000);
+</script>
 
 <footer>
   <div class="container">
